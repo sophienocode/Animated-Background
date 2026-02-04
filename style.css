@@ -1,0 +1,36 @@
+
+
+body {
+
+    animation: anim 8s infinite;
+}
+
+.data-text {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 25px;
+    width: 40%;
+    text-align: justify;
+    margin: 150px auto;
+}
+
+@keyframes anim {
+    0% {
+        background:#E4F2E7 ;
+    }
+    20% {
+        background: #97A6A0;
+    }
+    40% {
+        background: #93BFB7;
+    }
+    60% {
+        background: #387373 ;
+    }
+    80% {
+        background: #2D3E40;
+    }
+    100% {  
+        background:rgb(22, 127, 139)0 ;
+    }
+
+}
